@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chùa Hội Sơn - Tour 360°</title>
+<!-- Trang tạm: chỉ có khung VR360. Khi thiết kế web, giữ 3 dòng đánh dấu ★ là gắn được tour vào bất kỳ chỗ nào. -->
+<link rel="stylesheet" href="vr360/tour.css"> <!-- ★ -->
+<style>html, body { margin: 0; height: 100%; background: #0b0a09; } #vr360 { position: fixed; inset: 0; }</style>
+</head>
+<body>
+<div id="vr360"></div> <!-- ★ khung chứa tour, đặt kích thước tùy ý -->
+<script type="module">
+  import { mountTour } from "./vr360/tour.js"; // ★
+  window.vr360 = mountTour(document.getElementById("vr360")); // window.vr360.go("p103") để chuyển điểm từ trang ngoài
+</script>
+</body>
+</html>
