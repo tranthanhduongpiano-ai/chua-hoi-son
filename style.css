@@ -169,3 +169,6 @@ dialog { border: 0; padding: 0; color: var(--cream); } dialog::backdrop { backgr
   .tour-close span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } .tour-close { padding: 0 13px; } .tour-root .vr-top { max-width: calc(100% - 90px); }
 }
 @media (max-width: 699.98px) { .hero-photo { background-image: url("assets/mo-dau-san-trong-m.webp"); background-position: center top; } }
+
+/* chừa chỗ cho nút nhạc nền ở góc trái dưới */
+.hero-bottom { padding-left: max(74px, clamp(20px, 3.5vw, 52px)); }
