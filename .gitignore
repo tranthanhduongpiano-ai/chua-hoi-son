@@ -1,3 +1,13 @@
 TIEN-DO.md
 Mo trang.bat
 *.tmp
+serve.py
+*.truoc-sua-*
+__pycache__/
+
+thu-anh/
+# ảnh không dùng, không được đưa lên mạng
+assets/mo-dau.webp
+assets/mo-dau-360*
+assets/360/
+assets/anh/cong-tam-quan-da-xoa-day-dien*

@@ -3,16 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chùa Hội Sơn - Tour 360°</title>
-<!-- Trang tạm: chỉ có khung VR360. Khi thiết kế web, giữ 3 dòng đánh dấu ★ là gắn được tour vào bất kỳ chỗ nào. -->
-<link rel="stylesheet" href="vr360/tour.css"> <!-- ★ -->
-<style>html, body { margin: 0; height: 100%; background: #0b0a09; } #vr360 { position: fixed; inset: 0; }</style>
+<meta name="theme-color" content="#2b2118">
+<meta name="description" content="Khám phá lịch sử, cảnh quan, không gian thờ tự và giá trị di sản của Chùa Hội Sơn qua bộ ảnh thực tế.">
+<title>Chùa Hội Sơn - Lịch sử, kiến trúc và di sản</title>
+<meta property="og:title" content="Chùa Hội Sơn - Lịch sử, kiến trúc và di sản">
+<meta property="og:description" content="Khám phá lịch sử, cảnh quan, không gian thờ tự và giá trị di sản của Chùa Hội Sơn qua bộ ảnh thực tế.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tranthanhduongpiano-ai.github.io/chua-hoi-son/">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:image" content="https://tranthanhduongpiano-ai.github.io/chua-hoi-son/assets/noi/p183.webp">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="1600">
+<meta property="og:image:alt" content="Mặt tiền chánh điện Chùa Hội Sơn">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/lotus.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/mo-dau-san-trong.webp" media="(min-width: 700px)"><link rel="preload" as="image" href="assets/mo-dau-san-trong-m.webp" media="(max-width: 699.98px)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Trirong:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>/* Link cũ dạng /#p012 vẫn mở thẳng điểm 360 */ if (/^#p\d{3}$/.test(location.hash)) document.documentElement.classList.add("mo-tour");</script>
+<script src="content.js" defer></script><script src="app.js" defer></script>
 </head>
 <body>
-<div id="vr360"></div> <!-- ★ khung chứa tour, đặt kích thước tùy ý -->
-<script type="module">
-  import { mountTour } from "./vr360/tour.js"; // ★
-  window.vr360 = mountTour(document.getElementById("vr360")); // window.vr360.go("p103") để chuyển điểm từ trang ngoài
-</script>
-</body>
-</html>
+<a class="skip-link" href="#history" data-i18n="skip">Đến nội dung chính</a>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="temple" viewBox="0 0 64 52"><path d="M6 21q12 0 26-17 14 17 26 17M13 19h38M10 29q10-1 22-10 12 9 22 10M16 29v17m32-17v17M23 31v15m18-15v15M8 47h48M5 51h54M32 1v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M28 47V35h8v12" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="lotus" viewBox="0 0 80 52"><g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M40 42C21 30 30 12 40 3c10 9 19 27 0 39ZM40 42C18 43 9 28 9 14c14 1 24 9 31 28ZM40 42c22 1 31-14 31-28-14 1-24 9-31 28ZM40 43C21 51 6 41 2 28c14-3 28 2 38 15ZM40 43c19 8 34-2 38-15-14-3-28 2-38 15Z"/></g></symbol>
+<symbol id="i-360" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12c0 2 4 3.600 9 3.600s9-1.600 9-3.600M12 3c-2.600 2.200-4 5.400-4 9s1.400 6.800 4 9"/></g></symbol>
+<symbol id="i-phai" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-trai" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-len" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-dong" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="i-lon" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-chuong" viewBox="0 0 24 24"><path d="M12 3v2M8 18V11a4 6 0 0 1 8 0v7M6.500 18h11M12 18v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-gio" viewBox="0 0 24 24"><path d="M3 9h11a3 3 0 1 0-3-3M3 13h15a3 3 0 1 1-3 3M3 17h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<header class="site-header" id="header">
+  <a class="brand" href="#home" data-i18n-aria-label="homeLabel" aria-label="Chùa Hội Sơn - Trang chủ"><svg aria-hidden="true"><use href="#temple"/></svg><span>HỘI SƠN</span></a>
+  <nav class="liquid-nav" data-i18n-aria-label="navLabel" aria-label="Điều hướng chính" id="navigation"><span class="liquid-marker" aria-hidden="true"></span><a href="#history" data-i18n="navHistory">Lịch sử</a><a href="#grounds" data-i18n="navLandscape">Cảnh quan</a><a href="#spaces" data-i18n="navSpaces">Không gian chùa</a><a href="#heritage" data-i18n="navHeritage">Giá trị di sản</a><a href="#vr360" data-i18n="navVR">VR360</a></nav>
+  <div class="header-actions">
+    <div class="language-switch" role="group" data-i18n-aria-label="languageLabel" aria-label="Chọn ngôn ngữ"><button data-language="vi" aria-pressed="true" aria-label="Tiếng Việt" lang="vi">VI</button><button data-language="en" aria-pressed="false" aria-label="English" lang="en">EN</button></div>
+    <button class="icon-button" id="motionToggle" aria-pressed="true"><svg aria-hidden="true"><use href="#i-gio"/></svg></button>
+    <button class="menu-button" id="menuToggle" aria-expanded="false" aria-controls="navigation" data-i18n-aria-label="menuOpen" aria-label="Mở điều hướng"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home" aria-labelledby="heroTitle">
+  <div class="hero-photo" role="img" data-i18n-aria-label="heroAlt" aria-label="Tượng Bồ Tát Quán Thế Âm, hàng cửa vòm và những dây cờ phướn nhiều màu ở sân trong Chùa Hội Sơn."></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content">
+    <div class="hero-name"><p class="hero-intro" data-i18n="heroIntro">Ngôi chùa cổ bên dòng Đồng Nai.</p><h1 id="heroTitle"><span data-i18n="heroName">Hội Sơn</span> <em data-i18n="heroSuffix">cổ tự</em></h1></div>
+    <div class="hero-side"><p><span data-i18n="heroDesc">Tìm hiểu lịch sử, kiến trúc và đời sống văn hóa</span> <span data-i18n="heroDesc2">của Chùa Hội Sơn tại TP. Hồ Chí Minh.</span></p>
+      <div class="hero-actions"><button class="button button-gold" data-tour="p210"><svg aria-hidden="true"><use href="#i-360"/></svg><span data-i18n="heroTour">Vào tour 360°</span></button><a class="button button-line" href="#history" data-i18n="heroCTA">Tìm hiểu lịch sử</a></div></div>
+  </div>
+  <div class="hero-bottom"><span data-i18n="heroHonour">Di tích kiến trúc nghệ thuật quốc gia</span><span data-i18n="location">Long Bình, TP. Hồ Chí Minh</span><button class="bell-button" id="bellButton" data-i18n-aria-label="bellLabel" aria-label="Nghe tiếng chuông mô phỏng"><svg aria-hidden="true"><use href="#i-chuong"/></svg><span data-i18n="bell">Tiếng chuông</span></button></div>
+</section>
+
+<section class="story shell" id="history" aria-labelledby="storyTitle">
+  <figure class="story-photo"><button class="vom" data-photo="43" data-group="mot"><img src="assets/anh/chanh-dien-hoi-son.webp" srcset="assets/anh/chanh-dien-hoi-son-m.webp 800w, assets/anh/chanh-dien-hoi-son.webp 1800w" sizes="(max-width: 860px) 90vw, 42vw" data-photo-alt="43" alt="" width="1800" height="2775" loading="lazy"></button><figcaption><span data-photo-title="43">Chánh điện Chùa Hội Sơn</span><button class="link-360" data-tour-photo="43"></button></figcaption></figure>
+  <div class="story-copy"><h2 id="storyTitle"><span data-i18n="historyTitle">Lịch sử</span> <em data-i18n="historyEm">Chùa Hội Sơn</em></h2><p class="lead" data-i18n="historyLead">Chùa Hội Sơn tọa lạc trên một gò cao gần sông Đồng Nai, thuộc khu vực Long Bình, TP. Hồ Chí Minh.</p><p data-i18n="historyBody">Tương truyền chùa do Thiền sư Khánh Long khai sơn vào thế kỷ XVIII và được nhắc đến trong Gia Định thành thông chí. Ngôi chùa đã trải qua nhiều đợt trùng tu, gắn với lịch sử Phật giáo và cộng đồng địa phương.</p></div>
+</section>
+
+<section class="chronicle shell" id="timeline" aria-labelledby="chronicleTitle">
+  <h2 id="chronicleTitle"><span data-i18n="timelineTitle">Những mốc</span> <em data-i18n="timelineEm">lịch sử</em></h2>
+  <ol class="eras" id="eras"></ol>
+  <div class="lotus-line" aria-hidden="true"><span></span><svg><use href="#lotus"/></svg><span></span></div>
+</section>
+
+<section class="grounds" id="grounds" aria-labelledby="journeyTitle">
+  <div class="shell section-heading"><h2 id="journeyTitle"><span data-i18n="landscapeTitle">Cảnh quan</span> <em data-i18n="landscapeEm">khuôn viên chùa</em></h2><p data-i18n="landscapeIntro">Sân chùa, cây xanh và các lối đi trong khuôn viên Hội Sơn.</p>
+    <div class="scroll-buttons"><button class="icon-button" id="stripPrev" data-i18n-aria-label="prevPhoto" aria-label="Ảnh trước"><svg aria-hidden="true"><use href="#i-trai"/></svg></button><button class="icon-button" id="stripNext" data-i18n-aria-label="nextPhoto" aria-label="Ảnh tiếp"><svg aria-hidden="true"><use href="#i-phai"/></svg></button></div></div>
+  <div class="strip" id="strip" tabindex="0" role="group" data-i18n-aria-label="album" aria-label="Xem ảnh cảnh quan"></div>
+</section>
+
+<section class="architecture" id="spaces" aria-labelledby="architectureTitle">
+  <div class="shell architecture-inner">
+    <div class="architecture-copy"><h2 id="architectureTitle"><span data-i18n="spacesTitle">Không gian</span> <em data-i18n="spacesEm">và kiến trúc</em></h2><p class="architecture-intro" data-i18n="spacesIntro">Khám phá không gian bên trong chánh điện, hoành phi, câu đối và các tháp trong chùa.</p>
+      <div class="architecture-list" id="spaceList"></div></div>
+    <figure class="architecture-figure">
+      <button class="architecture-photo" id="expandSpace" data-i18n-aria-label="expand" aria-label="Phóng lớn ảnh đang xem"><img alt="" id="spaceImage"><span class="corner" aria-hidden="true"><svg><use href="#i-lon"/></svg></span></button>
+      <figcaption><span id="spaceCaption" aria-live="polite"></span><button class="link-360" id="spaceTour"></button></figcaption>
+      <div class="space-thumbnails" id="spaceThumbnails" role="group" data-i18n-aria-label="spacePhotos" aria-label="Chọn ảnh không gian chùa"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="heritage" id="heritage" aria-labelledby="heritageTitle">
+  <div class="shell section-heading"><h2 id="heritageTitle"><span data-i18n="heritageTitle">Lịch sử, nghệ thuật</span> <em data-i18n="heritageEm">và văn hóa</em></h2><p data-i18n="heritageIntro">Giá trị Hội Sơn được thể hiện qua tư liệu lịch sử, kiến trúc và sinh hoạt Phật giáo.</p></div>
+  <div class="shell" id="heritageList"></div>
+</section>
+
+<section class="gate" id="vr360" aria-labelledby="vrSectionTitle">
+  <div class="gate-stage">
+    <div class="gate-view" aria-hidden="true"><img id="gateA" alt=""><img id="gateB" alt=""></div>
+    <div class="gate-copy"><h2 id="vrSectionTitle"><span data-i18n="vrTitle">Tham quan</span> <em data-i18n="vrEm">VR360</em></h2><p data-i18n="vrIntro">Đi qua cổng, sân, chánh điện, hành lang, khu tháp và vườn sau bằng 207 điểm ảnh 360°. Kéo để nhìn quanh, bấm vòng tròn trên lối đi để bước tới.</p><button class="button button-gold" id="gateEnter"><svg aria-hidden="true"><use href="#i-360"/></svg><span data-i18n="vrEnter">Bước vào chùa</span></button></div>
+    <div class="gate-places"><p data-i18n="vrPick">Chọn nơi bắt đầu</p><ul id="gateList"></ul></div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visitTitle">
+  <div class="shell visit-inner">
+    <div class="visit-title"><svg aria-hidden="true"><use href="#lotus"/></svg><h2 id="visitTitle"><span data-i18n="visitTitle">Tham quan</span> <em data-i18n="visitEm">Chùa Hội Sơn</em></h2><p data-i18n="visitIntro">Địa chỉ và một số lưu ý khi đến chùa.</p></div>
+    <div class="visit-details">
+      <div><h3 data-i18n="visitLocation">Địa điểm</h3><p data-i18n="address">1A1 đường Nguyễn Xiển, khu vực Long Bình, TP. Hồ Chí Minh.</p><p class="visit-links"><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Ch%C3%B9a+H%E1%BB%99i+S%C6%A1n+Nguy%E1%BB%85n+Xi%E1%BB%83n" target="_blank" rel="noopener" data-i18n="map">Xem đường đi</a><button class="link-360" data-tour="p210"><svg aria-hidden="true"><use href="#i-360"/></svg><span data-i18n="roadTour">Xem đường vào chùa trong 360°</span></button></p></div>
+      <div><h3 data-i18n="visitClothing">Trang phục và chụp ảnh</h3><p data-i18n="visitClothingDesc">Mặc trang phục kín đáo. Xin phép trước khi chụp ảnh ở khu vực thờ tự.</p></div>
+      <div><h3 data-i18n="visitRespect">Giữ gìn không gian chung</h3><p data-i18n="visitRespectDesc">Nói khẽ, không xả rác và tránh làm gián đoạn việc hành lễ.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="shell"><a class="brand" href="#home" data-i18n-aria-label="homeLabel" aria-label="Chùa Hội Sơn - Trang chủ"><svg aria-hidden="true"><use href="#temple"/></svg><span>HỘI SƠN</span></a><p data-i18n="footerNote">Tìm hiểu và gìn giữ di sản.</p><a class="text-link" href="#home"><span data-i18n="backTop">Về đầu trang</span><svg aria-hidden="true"><use href="#i-len"/></svg></a></div></footer>
+
+<dialog class="lightbox" id="photoDialog" aria-labelledby="photoTitle">
+  <div class="lightbox-stage"><img id="lightboxImage" alt=""></div>
+  <div class="lightbox-caption"><div class="lightbox-move"><button class="icon-button" id="prevPhoto" data-i18n-aria-label="prevPhoto" aria-label="Ảnh trước"><svg aria-hidden="true"><use href="#i-trai"/></svg></button><span id="photoCount"></span><button class="icon-button" id="nextPhoto" data-i18n-aria-label="nextPhoto" aria-label="Ảnh tiếp"><svg aria-hidden="true"><use href="#i-phai"/></svg></button></div><h2 id="photoTitle" aria-live="polite"></h2><button class="link-360" id="photoTour"></button></div>
+  <button class="icon-button dialog-close" id="photoClose" data-i18n-aria-label="closePhoto" aria-label="Đóng ảnh"><svg aria-hidden="true"><use href="#i-dong"/></svg></button>
+</dialog>
+
+<dialog class="tour" id="tourDialog" data-i18n-aria-label="vrFrame" aria-label="Tour VR360 Chùa Hội Sơn">
+  <div class="tour-root" id="tourRoot"></div>
+  <p class="tour-wait" id="tourWait" role="status" data-i18n="tourWait">Đang mở tour 360°…</p>
+  <button class="tour-close" id="tourClose"><svg aria-hidden="true"><use href="#i-dong"/></svg><span data-i18n="tourClose">Về trang web</span></button>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
