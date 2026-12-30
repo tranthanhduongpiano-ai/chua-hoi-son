@@ -473,8 +473,8 @@ window.HOI_SON_PHOTOS = [
  },
  {
   "title": {
-   "vi": "Tháp dưới tán cây",
-   "en": "Tower beneath the trees"
+   "vi": "Tháp Tổ Khánh Long",
+   "en": "Stupa of founding master Khánh Long"
   },
   "file": "IMG_2198.JPG",
   "src": "assets/anh/img-2198.webp",
@@ -951,8 +951,8 @@ window.HOI_SON_PHOTOS = [
  },
  {
   "title": {
-   "vi": "Bia đá dưới gốc cây",
-   "en": "Stone stele beneath a tree"
+   "vi": "Đá mừng Phật Đản 2024 dưới gốc cây",
+   "en": "Vesak 2024 commemorative stone beneath a tree"
   },
   "file": "IMG_2420.JPG",
   "src": "assets/anh/img-2420.webp",
@@ -1244,7 +1244,7 @@ window.HOI_SON_ERAS = [
   ]
  }
 ];
-window.HOI_SON_GROUPS = {"grounds": [21, 27, 28, 31, 37, 0, 12, 2, 15], "spaces": [[24, 23, 4, 19, 45], [29, 30, 32, 33, 34, 35, 36, 13, 16, 46, 47, 48, 53, 55, 56], [38, 7, 8, 39, 17], [22, 5, 6], [25, 26, 49, 50, 51, 52]], "heritage": [40, 44, 42]};
+window.HOI_SON_GROUPS = {"grounds": [21, 27, 28, 31, 37, 0, 12, 2, 15], "spaces": [[24, 23, 4, 19, 45], [29, 30, 32, 33, 34, 35, 36, 13, 16, 46, 47, 48, 53, 55, 56], [38, 7, 8, 39, 17], [22, 5, 6], [25, 26, 49, 50, 51, 52]], "heritage": [7, 44, 42]};
 // Nơi bắt đầu ở mục VR360: điểm, hướng nhìn (null = hướng mặc định), tên Việt, tên Anh. Ảnh bìa: assets/noi/<điểm>.webp
 window.HOI_SON_PLACES = [
  [
