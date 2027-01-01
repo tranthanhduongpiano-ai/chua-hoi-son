@@ -33,8 +33,8 @@ const panoSrc = (src) => url(LITE ? src.replace(/\.webp$/, "-m.webp") : src);
 const byId = Object.fromEntries(SCENES.map((s) => [s.id, s]));
 // Chữ của khung tour: tiếng Việt mặc định, trang ngoài có thể gọi mountTour(el, { lang: "en" })
 const CHU = {
-  vi: { point: "Điểm", to: "Đi tới", bar: "Điều khiển tour 360", list: "Các điểm", map: "Sơ đồ", rotate: "Tự xoay", full: "Toàn màn hình", wide: "Toàn cảnh", near: "Quanh đây", head: "Các điểm 360°", close: "Đóng", mapLabel: "Sơ đồ vị trí các điểm 360", loading: "Đang tải ảnh 360°…", loadError: "Không tải được ảnh 360°.", webgl: "Trình duyệt này không hỗ trợ WebGL.", detail: "Các chi tiết", view: "Xem ảnh", prev: "Ảnh trước", next: "Ảnh sau" },
-  en: { point: "Point", to: "Go to", bar: "360 tour controls", list: "All points", map: "Map", rotate: "Auto-rotate", full: "Full screen", wide: "Whole site", near: "Nearby", head: "360° viewpoints", close: "Close", mapLabel: "Map of 360 viewpoints", loading: "Loading 360° photo…", loadError: "The 360° photo could not be loaded.", webgl: "This browser does not support WebGL.", detail: "Details", view: "View photo", prev: "Previous photo", next: "Next photo" },
+  vi: { point: "Điểm", to: "Đi tới", bar: "Điều khiển tour 360", list: "Các điểm", map: "Sơ đồ", rotate: "Tự xoay", full: "Toàn màn hình", wide: "Toàn cảnh", near: "Quanh đây", head: "Các điểm 360°", close: "Đóng", mapLabel: "Sơ đồ vị trí các điểm 360", loadError: "Không tải được ảnh 360°.", webgl: "Trình duyệt này không hỗ trợ WebGL.", detail: "Các chi tiết", view: "Xem ảnh", prev: "Ảnh trước", next: "Ảnh sau" },
+  en: { point: "Point", to: "Go to", bar: "360 tour controls", list: "All points", map: "Map", rotate: "Auto-rotate", full: "Full screen", wide: "Whole site", near: "Nearby", head: "360° viewpoints", close: "Close", mapLabel: "Map of 360 viewpoints", loadError: "The 360° photo could not be loaded.", webgl: "This browser does not support WebGL.", detail: "Details", view: "View photo", prev: "Previous photo", next: "Next photo" },
 };
 const KHU_EN = { "duong-vao": "Approach road", cong: "Gate and outer yard", "san-quan-am": "Quan Âm courtyard", "vuon-tuong": "Statue garden", "nha-khach": "Guest house", "san-co": "Flag courtyard", "chanh-dien": "Main hall", "hanh-lang": "Corridors around the main hall", "mat-tien": "Main hall façade", "vuon-noi-tu": "Inner garden", "khu-thap": "Tower area", "vuon-sau": "Rear garden", "san-tuong": "Statue courtyard", "khu-bia": "Historical stele area", "dinh-phat": "Buddha pavilions", "san-ben": "Side courtyard" };
 let C = CHU.vi, EN = false;
@@ -160,7 +160,6 @@ export function mountTour(root, { start, view: startView, lang } = {}) {
     moveSpeed: 1.25,
     mousewheelCtrlKey: false,
     touchmoveTwoFingers: false,
-    loadingTxt: C.loading,
     lang: { loadError: C.loadError, webglError: C.webgl },
     plugins: [
       [MarkersPlugin, {}],
@@ -179,7 +178,7 @@ export function mountTour(root, { start, view: startView, lang } = {}) {
           const back = fromNode && fromLink ? byId[toNode.id]?.links.find((l) => l.to === fromNode.id) : null;
           const go = fromNode && fromLink ? byId[fromNode.id]?.links.find((l) => l.to === toNode.id) : null;
           if (back && go) yaw = p.yaw + deg(back.az + 180 - go.az);
-          return { showLoader: true, effect: "fade", rotation: false, speed: 700, rotateTo: { yaw, pitch: Math.abs(p.pitch) > deg(25) ? 0 : p.pitch }, zoomTo: viewer.getZoomLevel() };
+          return { showLoader: false, effect: "fade", rotation: false, speed: 1000, rotateTo: { yaw, pitch: Math.abs(p.pitch) > deg(25) ? 0 : p.pitch }, zoomTo: viewer.getZoomLevel() };
         },
         arrowStyle: { element: makeArrow, size: { width: 84, height: 84 } },
         showLinkTooltip: false,
